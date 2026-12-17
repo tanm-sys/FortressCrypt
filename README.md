@@ -1,3 +1,9 @@
+![FortressCrypt · A Rust cryptography project](./docs/assets/readme-masthead.svg)
+
+The project documentation includes installation, examples, and a feature overview. Treat security claims as unverified unless independently reviewed.
+
+---
+
 # FortressCrypt
 
 ## Defense-Grade Security System
